@@ -1,6 +1,6 @@
 # 纸白扫描
 
-[打开网页版](https://zhibai-scan-9714.zaier9714.workers.dev)
+[打开网页版](https://zaier9714.github.io/zhibai/)
 
 手机拍照或选图，电脑可拖放或粘贴。照片在浏览器内处理，不会上传。关闭或刷新页面前请保存结果。
 
@@ -12,6 +12,6 @@
 
 ## 本地和部署
 
-直接打开 public/index.html 即可离线使用，无需构建。使用已登录的 Cloudflare Wrangler 在仓库根目录执行 `npx wrangler deploy` 即可更新站点。部署目录仅为 public，Git 推送不会自动发布。
+直接打开 public/index.html 即可离线使用，无需构建。将 `public/` 目录或 `.github/workflows/static.yml` 的修改推送到 `main` 分支后，GitHub Actions 会自动将 `public/` 发布到 GitHub Pages。
 
 长边处理上限为 2700 像素。书脊遮挡、严重弯曲和模糊可能影响可读性，请在打印前核对。
